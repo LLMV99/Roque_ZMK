@@ -175,9 +175,9 @@
         };
 
 
-        cad_layer {
-            display-name = "Navigation";
-            sensor-bindings = <&inc_dec_kp UP DOWN &inc_dec_kp LEFT RIGHT>;
+        navigation_layer {
+            display-name = "Nav";
+            sensor-bindings = <&scroll_up_down &scroll_left_right>;
             bindings = <
 // ╭───────────────┬───────────────┬───────────────┬───────────────┬───────────────┬────────────────╮                                 ╭───────────────┬───────────────┬───────────────┬───────────────┬───────────────┬──────────────────────────╮
       &kp HOME        &mkp MB1        MUP              &mkp MB3         ___          ___          /*|                                 |*/   &kp HOME       &kp N7          &kp N8          &kp N9            ___           ___
