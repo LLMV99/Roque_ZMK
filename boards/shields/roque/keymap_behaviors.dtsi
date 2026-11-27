@@ -21,7 +21,7 @@
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
             tapping-term-ms = <200>;
-            bindings = <&kp LGUI>, <&tog CAD>;
+            bindings = <&kp LGUI>, <&tog NAVIGATION>;
         };
         //Backlight Brightness
         bri_adjust: Brightness_Scroller {
