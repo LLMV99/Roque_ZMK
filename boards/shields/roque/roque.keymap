@@ -10,7 +10,7 @@
 #include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/backlight.h>
 #include "elpekenin/behaviors.dtsi"
-#define ZMK_POINTING_DEFAULT_MOVE_VAL 900
+#define ZMK_POINTING_DEFAULT_MOVE_VAL 1500
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 100
 #include <dt-bindings/zmk/pointing.h>
 
@@ -18,17 +18,17 @@
 #define ___ &trans
 
 // Layer numbers for use by the keymap & macros
-#define MACOS     0
-#define WINDOWS   1
-#define LNX_CLK   2
-#define LINUX     3
-#define M_SYMBOLS 4
-#define W_SYMBOLS 5
-#define NUMPAD    6
-#define M_FKEYS   7
-#define W_FKEYS   8
-#define KB_CONFIG 9
-#define CAD       10
+#define MACOS      0
+#define WINDOWS    1
+#define LNX_CLK    2
+#define LINUX      3
+#define M_SYMBOLS  4
+#define W_SYMBOLS  5
+#define NUMPAD     6
+#define M_FKEYS    7
+#define W_FKEYS    8
+#define KB_CONFIG  9
+#define NAVIGATION 10
 #define MUP &mmv MOVE_UP
 #define MDN &mmv MOVE_DOWN
 #define MLT &mmv MOVE_LEFT
@@ -176,7 +176,7 @@
 
 
         cad_layer {
-            display-name = "CAD";
+            display-name = "Navigation";
             sensor-bindings = <&inc_dec_kp UP DOWN &inc_dec_kp LEFT RIGHT>;
             bindings = <
 // ╭───────────────┬───────────────┬───────────────┬───────────────┬───────────────┬────────────────╮                                 ╭───────────────┬───────────────┬───────────────┬───────────────┬───────────────┬──────────────────────────╮

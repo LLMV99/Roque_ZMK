@@ -1,7 +1,7 @@
 / {
 
     behaviors {
-        // Toggle Numbers and CAD layer
+        // Toggle Numbers and Navigation layer
         td1: Toggle_Numpad_MacOS {
             display-name = "MacOS Symbols Tap Dance";
             compatible = "zmk,behavior-tap-dance";
@@ -16,8 +16,8 @@
             tapping-term-ms = <300>;
             bindings = <&mo W_SYMBOLS>, <&tog NUMPAD>;
         };
-        td3: Toggle_CAD {
-            display-name = "CAD Tap Dance";
+        td3: Toggle_Navigation {
+            display-name = "Navigation Tap Dance";
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
             tapping-term-ms = <200>;
