@@ -22,13 +22,14 @@
 #define WINDOWS    1
 #define LNX_CLK    2
 #define LINUX      3
-#define M_SYMBOLS  4
-#define W_SYMBOLS  5
-#define NUMPAD     6
-#define M_FKEYS    7
-#define W_FKEYS    8
-#define KB_CONFIG  9
-#define NAVIGATION 10
+#define IPAD       4
+#define M_SYMBOLS  5
+#define W_SYMBOLS  6
+#define NUMPAD     7
+#define M_FKEYS    8
+#define W_FKEYS    9
+#define KB_CONFIG  10
+#define NAVIGATION 11
 #define MUP &mmv MOVE_UP
 #define MDN &mmv MOVE_DOWN
 #define MLT &mmv MOVE_LEFT
@@ -93,8 +94,22 @@
             >;
         };
 
+        linux_clk_default_layer {
+            display-name = "iPad_CLK";
+            sensor-bindings = <&inc_dec_kp UP DOWN &inc_dec_kp LEFT RIGHT>;
+            bindings = <
+// ╭─────────────────┬─────────────┬────────────┬────────────────────┬─────────────────┬────────────╮                                         ╭───────────────┬─────────────────────┬───────────────────────────┬───────────────┬───────────────┬───────────────────────────╮
+       &kp  GRAVE       &kp Q          &kp W        &kp F                 &kp P           &kp B   /*|                                         |*/   &kp J          &kp L                &kp U                           &kp Y           &kp SEMI      &mt LC(BSPC) BSPC
+       &kp  TAB         &kp A          &kp R        &kp S                 &kp T           &kp G   /*├──────────────────╮╭─────────────────────┤*/   &kp M          &kp N                &kp E                           &kp I           &kp O         &kp BSLH
+       &scw LSHIFT 0    &kp Z          &kp X        &kp C                 &kp D           &kp V       &kp F16             &kp F17                   &kp K          &kp H                &kp COMMA                       &kp DOT         &kp FSLH      &kp APOS
+/* ╰─────────────────┴─────────────┴────────────┤*/ &mo KB_CONFIG         &kp LCTRL       &td3        &lt NUMPAD SPACE    &lt M_FKEYS ENTER         &td1           &mt RALT QMARK       &mt PSCRN DEL         //├───────────────┴───────────────┴───────────────────────────╯
+//                                              ╰────────────────────┴─────────────────┴────────────┴──────────────────╯╰─────────────────────┴───────────────┴─────────────────────┴───────────────────────────╯
+            >;
+        };
+
+        
         macos_symbols_layer {
-            display-name = "Symbols (Mac)";
+            display-name = "Symbols (Mac/iPad)";
             sensor-bindings = <&inc_dec_kp UP DOWN &inc_dec_kp LEFT RIGHT>;
             bindings = <
 //  ╭──────────────────────────┬───────────────────┬───────────────┬─────────────────┬─────────────────┬──────────────────╮                                          ╭─────────────────┬─────────────────┬─────────────────┬─────────────────┬─────────────────┬───────────────╮
@@ -134,7 +149,7 @@
 
 
         macos_f_keys_layer {
-            display-name = "F Keys (Mac)";
+            display-name = "F Keys (Mac/iPad)";
             sensor-bindings = <&inc_dec_kp UP DOWN &inc_dec_kp LEFT RIGHT>;
             bindings = <
 // ╭──────────────────────────────┬───────────────────┬───────────────┬───────────────┬───────────────┬────────────────╮                                 ╭────────────────────┬───────────────┬───────────────────┬────────────────────┬───────────────┬───────────────╮
@@ -194,9 +209,5 @@
         extra1 {
             status = "reserved";
         };
-        extra2 {
-            status = "reserved";
-        };
     };
-
 };
