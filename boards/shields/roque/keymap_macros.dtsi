@@ -53,7 +53,7 @@
         };
 
         df_lnx1: df_lnx1 {
-            display-name = "Set Connection Default Layer to Colemak in Linux";
+            display-name = "Set Connection Default Layer to Colemak on Linux";
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&df LNX_CLK>;
@@ -64,6 +64,12 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&df LINUX>;
+        };
+        df_ipad: df_ipad {
+            display-name = "Set Connection Default Layer to Colemak on iPad";
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&df IPAD>;
         };
 
         // Invoke MacOS dictation
